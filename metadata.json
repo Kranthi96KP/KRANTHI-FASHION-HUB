@@ -1,0 +1,6 @@
+{
+  "name": "KRANTHI FASHION HUB",
+  "description": "Luxury Indian couture and contemporary fashion e-commerce platform from Dharamavaram, Andhra Pradesh, featuring AI Fashion Stylist, Virtual Try-On, real-time inventory, and admin analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
